@@ -1,0 +1,95 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #475569;
+}
+
+/* Container & Divs */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 2px solid #cbd5e1;
+  transition: all 0.3s ease;
+}
+
+.card h2 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 3px solid #94a3b8;
+  margin-top: 12px;
+}
+
+/* First Media Query (e.g. min-width: 600px -> Tablet view) */
+@media screen and (min-width: 600px) {
+  .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    flex: 1 1 calc(50% - 10px);
+    background-color: #f8fafc;
+    border-color: #3b82f6;
+  }
+  
+  body {
+    background-color: #e2e8f0;
+  }
+}
+
+/* Second Media Query (e.g. min-width: 992px -> Desktop view) */
+@media screen and (min-width: 992px) {
+  .container {
+    max-width: 1200px;
+  }
+  
+  .card {
+    flex: 1 1 calc(33.333% - 14px);
+    background-color: #ffffff;
+    border-color: #1e40af;
+  }
+  
+  body {
+    background-color: #cbd5e1;
+  }
+}
